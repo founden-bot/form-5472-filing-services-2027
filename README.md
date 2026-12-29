@@ -1,6 +1,8 @@
 # Form 5472 filing services for a foreign-owned US LLC: price, who prepares it, who pays for a mistake (tax year 2026)
 
-A US LLC with one owner abroad sends Form 5472 with a pro forma Form 1120, by fax or post, by April 15, 2027 for the year 2026. The penalty for a missing or incomplete form is $25,000. These are 23 services that file it, read on 25 Dec 2026.
+A US single-member LLC wholly owned by a foreign person and treated as disregarded for federal income tax generally files Form 5472 with a pro forma Form 1120 for a tax year in which it has a reportable transaction with a related party. If there are no reportable transactions in the tax year, the LLC does not have to file Form 5472.
+
+For calendar year 2026 the usual deadline is April 15, 2027. [Check the date](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-deadline#deadline) or compare the 23 services below. Check whether each quote includes sending the return to the IRS.
 
 - **Lowest price to have one year prepared and sent: $149** at Be Filing and Form5472 Prep.
 - **Lowest price with a CPA or an enrolled agent: from $299** at Zenind. Zenind, Form5472.online, Taxhub and GenZone say a CPA or an enrolled agent prepares or signs it.
@@ -9,10 +11,10 @@ A US LLC with one owner abroad sends Form 5472 with a pro forma Form 1120, by fa
 
 The full comparison, kept up to date: [LLCformation.cc/form-5472-filing-service](https://llcformation.cc/form-5472-filing-service?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-page)
 
-## Prices for our readers
+## Prices that include sending the forms
 
-- **5472Direct**: $179.10 for a first filing with code `LLCFORMATION10`, $199 without it.
-- **Form5472.online**: $423 for a first filing with code `LLCFORMATION`, $448 without it (until 30 Apr 2027). Add $99 if the LLC had income or expenses.
+- **[5472Direct](https://llcformation.cc/is-5472direct-legit?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-filing-5472direct)** charges $179.10 with code `LLCFORMATION10` (10% off first filing), $199 without it.
+- **[Form5472.online](https://llcformation.cc/is-form5472-online-legit?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-filing-form5472-online)** charges $423 with code `LLCFORMATION` ($25 off one order, until 30 Apr 2027), $448 without it. If the LLC had income or expenses, the price is $522 with the code or $547 without it.
 
 Some of the links are from our partners. We might earn a commission if you click one.
 
@@ -98,11 +100,11 @@ As CSV, with each service's own words and the page they stand on: [form-5472-fil
 
 **Do I need a CPA?** No. The IRS asks only that anyone you pay to prepare the form has an IRS number, the PTIN. A CPA, an enrolled agent or an attorney may also speak to the IRS for you about a penalty.
 
-**My LLC had no sales in 2026. Do I still file?** Yes, if money moved between you and the LLC, and paying its formation costs counts.
+**My LLC had no sales in 2026. Do I still file?** Formation-related payments, owner contributions and distributions can be reportable even if the LLC has no revenue. So can loans, services, rent and payments between the LLC and the owner's other companies.
 
-**My LLC was formed in the last days of December 2026. Do I file for 2026?** Yes, if you paid its formation costs or put money in before the year ended. An LLC that starts on January 1, 2027 has no 2026 year and files its first form in 2028.
+**My LLC was formed in the last days of December 2026. Do I file for 2026?** Check the effective date on the approved formation document. A December start can create a short first year with reportable transactions. An LLC first effective January 1, 2027 has no 2026 tax year.
 
-**When is it due?** April 15, 2027 for a calendar year 2026. Form 7004, sent by that day, moves it to October 15: [llcformation.cc/form-7004](https://llcformation.cc/form-7004?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-extension).
+**When is it due?** April 15, 2027 for a calendar year 2026. A timely [Form 7004](https://llcformation.cc/form-7004?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-extension) generally extends that to October 15, 2027.
 
 **I missed earlier years.** File them before the IRS writes: [llcformation.cc/late-form-5472](https://llcformation.cc/late-form-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-late) has the steps and what a late year costs.
 
