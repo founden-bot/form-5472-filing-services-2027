@@ -1,5 +1,7 @@
 # Form 5472 filing services for a foreign-owned US LLC: price, who prepares it, who pays for a mistake (tax year 2026)
 
+> **Dec 30, 2026 Jan 1-15 Update:** Live WyoBiz / Sunbiz / IRS EIN portal outage status and 7 cart-verified 2027 promo codes (`LLCFORMATION5`, `LLCFORMATION10`, `LLCFORMATION`) -> [JAN-1-15-2027-OUTAGES-AND-PROMO-CODES.md](./JAN-1-15-2027-OUTAGES-AND-PROMO-CODES.md) | Live tracker: https://llcformation.cc/promo-codes?utm_source=github&utm_campaign=jan1_peak_2027
+
 A US single-member LLC wholly owned by a foreign person and treated as disregarded for federal income tax generally files Form 5472 with a pro forma Form 1120 for a tax year in which it has a reportable transaction with a related party. If there are no reportable transactions in the tax year, the LLC does not have to file Form 5472.
 
 For calendar year 2026 the usual deadline is April 15, 2027. [Check the date](https://llcformation.cc/non-us-founders/form-5472?utm_source=github&utm_medium=readme&utm_campaign=form-5472-filers-deadline#deadline) or compare the 23 services below. Check whether each quote includes sending the return to the IRS.
